@@ -12,7 +12,7 @@ Arclay builds, deploys and supports private digital systems for companies that n
 
 **Find the break before your customer does.**
 
-[Automatic QA](https://automatic-qa.arclay.tn) maps your website, runs real-browser checks and keeps the evidence next to every issue. You start with a URL, not a test suite.
+[Automatic QA](https://automatic-qa.arclay.tn?utm_source=github&utm_medium=readme&utm_campaign=org-profile) maps your website, runs real-browser checks and keeps the evidence next to every issue. You start with a URL, not a test suite.
 
 - **Browser checks on every scan.** Broken links, JavaScript errors, accessibility (axe-core WCAG A/AA), SEO basics, mobile layout and security headers, grouped into issues with screenshots.
 - **Visual regression.** Desktop and mobile screenshots compared with accepted baselines.
@@ -28,9 +28,9 @@ Arclay builds, deploys and supports private digital systems for companies that n
 | Pro | $49 / month | 25 | Hourly |
 | Team | $99 / month | 100 | Every 15 minutes |
 
-Free workspaces are open now: **[start with a URL →](https://automatic-qa.arclay.tn/signup)**
+Free workspaces are open now: **[start with a URL →](https://automatic-qa.arclay.tn/signup?utm_source=github&utm_medium=readme&utm_campaign=org-profile)**
 
-Free browser tools, no signup: [security headers checker](https://automatic-qa.arclay.tn/tools/security-headers-checker) · [CSP evaluator](https://automatic-qa.arclay.tn/tools/csp-evaluator) · [security.txt generator](https://automatic-qa.arclay.tn/tools/security-txt-generator) · [OIDC discovery checker](https://automatic-qa.arclay.tn/tools/oidc-discovery-checker)
+Free browser tools, no signup: [security headers checker](https://automatic-qa.arclay.tn/tools/security-headers-checker?utm_source=github&utm_medium=readme&utm_campaign=org-profile) · [CSP evaluator](https://automatic-qa.arclay.tn/tools/csp-evaluator?utm_source=github&utm_medium=readme&utm_campaign=org-profile) · [security.txt generator](https://automatic-qa.arclay.tn/tools/security-txt-generator?utm_source=github&utm_medium=readme&utm_campaign=org-profile) · [OIDC discovery checker](https://automatic-qa.arclay.tn/tools/oidc-discovery-checker?utm_source=github&utm_medium=readme&utm_campaign=org-profile)
 
 ---
 
